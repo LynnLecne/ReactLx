@@ -1,0 +1,67 @@
+/* Contentor principal do FrontOffice */
+.layout-frontoffice {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: radial-gradient(circle at top, #1f242d 0%, #16171d 100%);
+  color: #f3f4f6;
+}
+
+/* Área central onde as páginas são carregadas */
+.layout-frontoffice main {
+  flex: 1;
+  width: 100%;
+  max-width: 750px;
+  margin: 40px auto;
+  padding: 35px 25px;
+  background-color: #1e2229;
+  border-radius: 16px;
+  border: 1px solid #2e303a;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  box-sizing: border-box;
+}
+
+/* Títulos dentro das páginas do FrontOffice */
+.layout-frontoffice main h1,
+.layout-frontoffice main h2 {
+  color: #ffffff;
+  margin-top: 0;
+  margin-bottom: 24px;
+  padding-bottom: 14px;
+  border-bottom: 2px solid #2e303a;
+}
+
+/* Transforma os links soltos da Homepage e Conteúdos em botões modernos */
+.layout-frontoffice main a {
+  display: block;
+  width: 100%;
+  max-width: 340px;
+  margin: 12px auto;
+  padding: 14px 20px;
+  background-color: #282c34;
+  color: #61dafb;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.05rem;
+  border-radius: 10px;
+  border: 1px solid rgba(97, 218, 251, 0.25);
+  box-sizing: border-box;
+  transition: all 0.25s ease;
+}
+
+.layout-frontoffice main a:hover {
+  background-color: #61dafb;
+  color: #16171d;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(97, 218, 251, 0.25);
+}
+
+/* Rodapé discreto no fundo da página */
+.layout-frontoffice footer {
+  padding: 20px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #9ca3af;
+  border-top: 1px solid #2e303a;
+  background-color: #16171d;
+}

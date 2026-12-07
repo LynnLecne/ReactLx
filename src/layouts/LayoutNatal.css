@@ -1,0 +1,177 @@
+/* Fundo geral da página */
+body {
+  background-color: #f4f7f5;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Contentor principal da página de prendas */
+.prendas-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(22, 91, 51, 0.1);
+  border-top: 8px solid #c41e3a; /* Vermelho Natal */
+}
+
+/* Título principal */
+.prendas-container h1 {
+  color: #165b33; /* Verde Pinheiro */
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+  border-bottom: 2px dashed #d4af37; /* Linha dourada */
+  padding-bottom: 15px;
+}
+
+/* Área dos botões de ação */
+.botoes-grupo {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+/* Estilização base para os botões dentro desta página */
+.botoes-grupo button {
+  background-color: #165b33;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.botoes-grupo button:hover {
+  background-color: #c41e3a;
+  transform: translateY(-2px);
+}
+
+/* Lista de compras / prendas */
+.lista-natal {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.item-prenda {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fafafa;
+  border-left: 5px solid #c41e3a;
+  padding: 15px 20px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  transition: box-shadow 0.2s;
+}
+
+.item-prenda:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.item-prenda.comprado {
+  border-left-color: #165b33;
+  background-color: #eef6f1;
+  text-decoration: line-through;
+  color: #6c757d;
+}
+
+.layout-natal {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #102a1c; /* Fundo verde-escuro natalício suave */
+}
+
+.layout-natal main {
+  flex: 1; /* Empurra o footer "Merry christmas" para o fundo da página */
+}
+
+/* Ajusta o espaçamento entre os 3 blocos */
+.botoes-grupo {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+/* Coloca o botão em cima e o avatar em baixo */
+.botao-personagem a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+/* Estilo do avatar redondo por baixo do botão */
+.avatar-btn {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #165b33; /* Aro verde pinheiro */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s, border-color 0.2s;
+  background-color: #ffffff;
+}
+
+/* Destaque visual quando o personagem está selecionado ou ao passar o rato */
+.botao-personagem a:hover .avatar-btn,
+.avatar-btn.ativo {
+  transform: scale(1.1);
+  border-color: #c41e3a; /* Muda o aro para vermelho Natal */
+  box-shadow: 0 0 0 3px #d4af37; /* Brilho dourado à volta */
+}
+
+.layout-natal {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.layout-natal main {
+  flex: 1;
+}
+
+/* Estilo do rodapé natalício */
+.footer-natal {
+  background-color: #165b33; /* Verde Pinheiro igual à Navbar */
+  color: #ffffff;
+  border-top: 4px solid #d4af37; /* Linha dourada no topo */
+  padding: 24px 20px;
+  margin-top: 40px;
+  text-align: center;
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.footer-conteudo {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.footer-titulo {
+  font-size: 1.15rem;
+  font-weight: bold;
+  color: #ffffff;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+.footer-subtitulo {
+  font-size: 0.85rem;
+  color: #d4af37; /* Destaque dourado */
+  margin: 0;
+  font-weight: 500;
+}
